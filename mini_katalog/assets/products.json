@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "title": "Kulaklık",
+    "price": 799.90,
+    "desc": "Günlük kullanım için kablosuz kulaklık.",
+    "img": "assets/images/kulaklik.jpg"
+  },
+  {
+    "id": 2,
+    "title": "Klavye",
+    "price": 1299.00,
+    "desc": "Mekanik hissiyatlı, kompakt klavye.",
+    "img": "assets/images/klavye.jpg"
+  },
+  {
+    "id": 3,
+    "title": "Mouse",
+    "price": 499.50,
+    "desc": "Ergonomik ve hafif mouse.",
+    "img": "assets/images/mouse.jpg"
+  },
+  {
+    "id": 4,
+    "title": "Mouse pad",
+    "price": 199.99,
+    "desc": "Bilek destekli mouse pad",
+    "img": "assets/images/mouse-pad.jpg"
+  }
+]
